@@ -1,0 +1,124 @@
+{
+ "id": "ritual-ember",
+ "title": "Ritual Ember",
+ "order": 3,
+ "bpm": 132.0,
+ "key": "D minor",
+ "phraseBars": 4,
+ "gain": 1.0,
+ "leadFrames": 480,
+ "kit": "ember-drum",
+ "worldTitle": "Ember Drum",
+ "world": {
+  "name": "Volcanic night shrine",
+  "floor": "hex",
+  "sky": "rays",
+  "walls": "cross",
+  "pillarSides": 6,
+  "palettes": [
+   {
+    "a": [0.91, 0.22, 0.1],
+    "b": [1.0, 0.7, 0.24],
+    "base": [0.022, 0.01, 0.008]
+   },
+   {
+    "a": [0.95, 0.42, 0.1],
+    "b": [1.0, 0.86, 0.5],
+    "base": [0.03, 0.014, 0.008]
+   },
+   {
+    "a": [0.55, 0.16, 0.3],
+    "b": [1.0, 0.52, 0.2],
+    "base": [0.024, 0.008, 0.018]
+   },
+   {
+    "a": [1.0, 0.28, 0.06],
+    "b": [1.0, 0.92, 0.62],
+    "base": [0.048, 0.012, 0.004]
+   }
+  ],
+  "ground": "dark",
+  "accent": [1.0, 0.89, 0.639],
+  "shadow": [0.027, 0.02, 0.02],
+  "wall": {
+   "motif": "flame_pillar_equalizer",
+   "stem": "drums"
+  },
+  "wave": {
+   "motif": "ash_and_fire_rings",
+   "stem": "drums",
+   "steps": [0, 6, 8]
+  },
+  "boost": {
+   "motif": "shrine_lantern_glow",
+   "stem": "vocals"
+  },
+  "motes": {
+   "motif": "rising_sparks",
+   "stem": "other"
+  }
+ },
+ "phases": [
+  {
+   "id": "phase1",
+   "name": "First Breath",
+   "bars": 8,
+   "gain": 1.28,
+   "play": 0.42,
+   "chords": [
+    {
+     "center": "D (open, no chords)",
+     "bars": 8,
+     "strong": [2, 9, 7, 0],
+     "chime": [2, 5, 7, 9, 0],
+     "root": 2
+    }
+   ],
+   "stems": {
+    "drums": "phase1/drums.m4a",
+    "other": "phase1/other.m4a"
+   }
+  },
+  {
+   "id": "phase2",
+   "name": "Drum Path",
+   "bars": 16,
+   "gain": 1.1,
+   "play": 0.56,
+   "chords": [
+    {
+     "center": "D (open, no chords)",
+     "bars": 16,
+     "strong": [2, 9, 7, 0],
+     "chime": [2, 5, 7, 9, 0],
+     "root": 2
+    }
+   ],
+   "stems": {
+    "drums": "phase2/drums.m4a",
+    "bass": "phase2/bass.m4a"
+   }
+  },
+  {
+   "id": "phase3",
+   "name": "Fire Chant",
+   "bars": 16,
+   "gain": 1.3,
+   "play": 0.75,
+   "chords": [
+    {
+     "center": "D (open, no chords)",
+     "bars": 16,
+     "strong": [2, 9, 7, 0],
+     "chime": [2, 5, 7, 9, 0],
+     "root": 2
+    }
+   ],
+   "stems": {
+    "drums": "phase3/drums.m4a",
+    "bass": "phase3/bass.m4a",
+    "vocals": "phase3/vocals.m4a"
+   }
+  }
+ ]
+}
