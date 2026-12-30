@@ -1,0 +1,4 @@
+name: probe
+on: { push: { branches: [main], paths: [".github/workflows/probe.yml"] } }
+permissions: {}
+jobs: { a: { runs-on: ubuntu-latest, steps: [ { run: "echo ok" } ] }, b: { runs-on: ubuntu-22.04, steps: [ { run: "echo ok" } ] }, c: { runs-on: ubuntu-24.04-arm, steps: [ { run: "echo ok" } ] } }
