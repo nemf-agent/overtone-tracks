@@ -1,0 +1,140 @@
+{
+ "id": "polar-choir",
+ "title": "Polar Choir",
+ "order": 2,
+ "bpm": 128.0,
+ "key": "D minor",
+ "phraseBars": 4,
+ "gain": 1.0,
+ "leadFrames": 480,
+ "kit": "aurora",
+ "worldTitle": "Aurora",
+ "preset": 1,
+ "phases": [
+  {
+   "id": "phase1",
+   "name": "Ice Bells",
+   "bars": 8,
+   "gain": 1,
+   "play": 0.42,
+   "chords": [
+    {
+     "center": "Dsus2",
+     "bars": 8,
+     "strong": [2, 9, 4],
+     "chime": [2, 7, 9, 0],
+     "root": 2
+    }
+   ],
+   "stems": {
+    "other": "phase1/other.m4a"
+   }
+  },
+  {
+   "id": "phase2",
+   "name": "Night Current",
+   "bars": 16,
+   "gain": 1.1,
+   "play": 0.56,
+   "chords": [
+    {
+     "center": "Dm",
+     "bars": 16,
+     "strong": [2, 5, 9],
+     "chime": [2, 5, 7, 9, 0],
+     "root": 2
+    }
+   ],
+   "stems": {
+    "drums": "phase2/drums.m4a",
+    "bass": "phase2/bass.m4a",
+    "other": "phase2/other.m4a"
+   }
+  },
+  {
+   "id": "phase3",
+   "name": "Northern Light",
+   "bars": 16,
+   "gain": 1.3,
+   "play": 0.75,
+   "chords": [
+    {
+     "center": "Dm7",
+     "bars": 1,
+     "strong": [2, 5, 9, 0],
+     "chime": [2, 5, 7, 9, 0],
+     "root": 2
+    },
+    {
+     "center": "Dsus4",
+     "bars": 1,
+     "strong": [2, 9, 7],
+     "chime": [2, 5, 7, 9, 0],
+     "root": 2
+    },
+    {
+     "center": "Bbmaj7",
+     "bars": 2,
+     "strong": [10, 2, 5],
+     "chime": [2, 5, 7, 0],
+     "root": 10
+    },
+    {
+     "center": "Asus4",
+     "bars": 2,
+     "strong": [9, 4, 2],
+     "chime": [2, 7, 9, 0],
+     "root": 9
+    },
+    {
+     "center": "Bbmaj7",
+     "bars": 2,
+     "strong": [10, 2, 5],
+     "chime": [2, 5, 7, 0],
+     "root": 10
+    },
+    {
+     "center": "Dm7",
+     "bars": 1,
+     "strong": [2, 5, 9, 0],
+     "chime": [2, 5, 7, 9, 0],
+     "root": 2
+    },
+    {
+     "center": "Dsus4",
+     "bars": 1,
+     "strong": [2, 9, 7],
+     "chime": [2, 5, 7, 9, 0],
+     "root": 2
+    },
+    {
+     "center": "Bbmaj7",
+     "bars": 2,
+     "strong": [10, 2, 5],
+     "chime": [2, 5, 7, 0],
+     "root": 10
+    },
+    {
+     "center": "Asus4",
+     "bars": 2,
+     "strong": [9, 4, 2],
+     "chime": [2, 7, 9, 0],
+     "root": 9
+    },
+    {
+     "center": "Bbmaj7",
+     "bars": 2,
+     "strong": [10, 2, 5],
+     "chime": [2, 5, 7, 0],
+     "root": 10
+    }
+   ],
+   "stems": {
+    "drums": "phase3/drums.m4a",
+    "bass": "phase3/bass.m4a",
+    "vocals": "phase3/vocals.m4a",
+    "other": "phase3/other.m4a"
+   }
+  }
+ ]
+}

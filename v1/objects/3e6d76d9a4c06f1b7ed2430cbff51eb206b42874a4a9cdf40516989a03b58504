@@ -1,0 +1,295 @@
+{
+ "id": "blue-hour-social",
+ "title": "Blue Hour Social",
+ "order": 6,
+ "bpm": 118.0,
+ "key": "Bb major",
+ "phraseBars": 4,
+ "gain": 1.0,
+ "swing": 0.6667,
+ "leadFrames": 480,
+ "kit": "midnight-brass",
+ "worldTitle": "Midnight Brass",
+ "world": {
+  "name": "Rain-slicked midnight neon streets",
+  "floor": "grid",
+  "sky": "horizon",
+  "walls": "line",
+  "pillarSides": 4,
+  "palettes": [
+   {
+    "a": [0.91, 0.52, 0.14],
+    "b": [0.25, 0.82, 0.9],
+    "base": [0.01, 0.012, 0.05]
+   },
+   {
+    "a": [1.0, 0.6, 0.18],
+    "b": [0.55, 0.62, 1.0],
+    "base": [0.026, 0.016, 0.04]
+   },
+   {
+    "a": [0.22, 0.42, 0.95],
+    "b": [1.0, 0.74, 0.36],
+    "base": [0.006, 0.018, 0.056]
+   },
+   {
+    "a": [0.98, 0.46, 0.22],
+    "b": [0.4, 0.9, 0.95],
+    "base": [0.032, 0.012, 0.036]
+   }
+  ],
+  "ground": "dark",
+  "accent": [1.0, 0.851, 0.627],
+  "shadow": [0.02, 0.024, 0.059],
+  "wall": {
+   "motif": "marquee_streetlight_equalizer",
+   "stem": "other"
+  },
+  "wave": {
+   "motif": "rain_puddle_ripples",
+   "stem": "bass",
+   "steps": [0, 4, 8, 12]
+  },
+  "boost": {
+   "motif": "saxophone_spotlight",
+   "stem": "vocals"
+  },
+  "motes": {
+   "motif": "rain_streaks",
+   "stem": "drums"
+  }
+ },
+ "phases": [
+  {
+   "id": "phase1",
+   "name": "After Hours",
+   "bars": 16,
+   "gain": 0.95,
+   "play": 0.42,
+   "chords": [
+    {
+     "center": "Cm7",
+     "bars": 1,
+     "strong": [0, 3, 7, 10],
+     "chime": [0, 3, 5, 7, 10],
+     "root": 0
+    },
+    {
+     "center": "F7",
+     "bars": 4,
+     "strong": [5, 9, 0, 3],
+     "chime": [0, 3, 5, 7],
+     "root": 5
+    },
+    {
+     "center": "Bb7",
+     "bars": 1,
+     "strong": [10, 2, 5, 8],
+     "chime": [0, 5, 10, 2],
+     "root": 10
+    },
+    {
+     "center": "Ebmaj7",
+     "bars": 1,
+     "strong": [3, 7, 10],
+     "chime": [0, 3, 5, 7, 10],
+     "root": 3
+    },
+    {
+     "center": "Bb7",
+     "bars": 2,
+     "strong": [10, 2, 5, 8],
+     "chime": [0, 5, 10, 2],
+     "root": 10
+    },
+    {
+     "center": "Cm7",
+     "bars": 2,
+     "strong": [0, 3, 7, 10],
+     "chime": [0, 3, 5, 7, 10],
+     "root": 0
+    },
+    {
+     "center": "Gm7",
+     "bars": 1,
+     "strong": [7, 10, 2, 5],
+     "chime": [0, 5, 7, 10],
+     "root": 7
+    },
+    {
+     "center": "Cm7",
+     "bars": 1,
+     "strong": [0, 3, 7, 10],
+     "chime": [0, 3, 5, 7, 10],
+     "root": 0
+    },
+    {
+     "center": "F7",
+     "bars": 3,
+     "strong": [5, 9, 0, 3],
+     "chime": [0, 3, 5, 7],
+     "root": 5
+    }
+   ],
+   "stems": {
+    "drums": "phase1/drums.m4a",
+    "bass": "phase1/bass.m4a"
+   }
+  },
+  {
+   "id": "phase2",
+   "name": "Blue Smoke",
+   "bars": 16,
+   "gain": 1.1,
+   "play": 0.56,
+   "chords": [
+    {
+     "center": "Cm7",
+     "bars": 1,
+     "strong": [0, 3, 7, 10],
+     "chime": [0, 3, 5, 7, 10],
+     "root": 0
+    },
+    {
+     "center": "F7",
+     "bars": 4,
+     "strong": [5, 9, 0, 3],
+     "chime": [0, 3, 5, 7],
+     "root": 5
+    },
+    {
+     "center": "Bb7",
+     "bars": 1,
+     "strong": [10, 2, 5, 8],
+     "chime": [0, 5, 10, 2],
+     "root": 10
+    },
+    {
+     "center": "Ebmaj7",
+     "bars": 1,
+     "strong": [3, 7, 10],
+     "chime": [0, 3, 5, 7, 10],
+     "root": 3
+    },
+    {
+     "center": "Bb7",
+     "bars": 2,
+     "strong": [10, 2, 5, 8],
+     "chime": [0, 5, 10, 2],
+     "root": 10
+    },
+    {
+     "center": "Cm7",
+     "bars": 2,
+     "strong": [0, 3, 7, 10],
+     "chime": [0, 3, 5, 7, 10],
+     "root": 0
+    },
+    {
+     "center": "Gm7",
+     "bars": 1,
+     "strong": [7, 10, 2, 5],
+     "chime": [0, 5, 7, 10],
+     "root": 7
+    },
+    {
+     "center": "Cm7",
+     "bars": 1,
+     "strong": [0, 3, 7, 10],
+     "chime": [0, 3, 5, 7, 10],
+     "root": 0
+    },
+    {
+     "center": "F7",
+     "bars": 3,
+     "strong": [5, 9, 0, 3],
+     "chime": [0, 3, 5, 7],
+     "root": 5
+    }
+   ],
+   "stems": {
+    "drums": "phase2/drums.m4a",
+    "bass": "phase2/bass.m4a",
+    "vocals": "phase2/vocals.m4a",
+    "other": "phase2/other.m4a"
+   }
+  },
+  {
+   "id": "phase3",
+   "name": "Full House",
+   "bars": 16,
+   "gain": 1.36,
+   "play": 0.75,
+   "chords": [
+    {
+     "center": "Cm7",
+     "bars": 1,
+     "strong": [0, 3, 7, 10],
+     "chime": [0, 3, 5, 7, 10],
+     "root": 0
+    },
+    {
+     "center": "F7",
+     "bars": 4,
+     "strong": [5, 9, 0, 3],
+     "chime": [0, 3, 5, 7],
+     "root": 5
+    },
+    {
+     "center": "Bb7",
+     "bars": 1,
+     "strong": [10, 2, 5, 8],
+     "chime": [0, 5, 10, 2],
+     "root": 10
+    },
+    {
+     "center": "Ebmaj7",
+     "bars": 1,
+     "strong": [3, 7, 10],
+     "chime": [0, 3, 5, 7, 10],
+     "root": 3
+    },
+    {
+     "center": "Bb7",
+     "bars": 2,
+     "strong": [10, 2, 5, 8],
+     "chime": [0, 5, 10, 2],
+     "root": 10
+    },
+    {
+     "center": "Cm7",
+     "bars": 2,
+     "strong": [0, 3, 7, 10],
+     "chime": [0, 3, 5, 7, 10],
+     "root": 0
+    },
+    {
+     "center": "Gm7",
+     "bars": 1,
+     "strong": [7, 10, 2, 5],
+     "chime": [0, 5, 7, 10],
+     "root": 7
+    },
+    {
+     "center": "Cm7",
+     "bars": 1,
+     "strong": [0, 3, 7, 10],
+     "chime": [0, 3, 5, 7, 10],
+     "root": 0
+    },
+    {
+     "center": "F7",
+     "bars": 3,
+     "strong": [5, 9, 0, 3],
+     "chime": [0, 3, 5, 7],
+     "root": 5
+    }
+   ],
+   "stems": {
+    "drums": "phase3/drums.m4a",
+    "bass": "phase3/bass.m4a",
+    "other": "phase3/other.m4a"
+   }
+  }
+ ]
+}

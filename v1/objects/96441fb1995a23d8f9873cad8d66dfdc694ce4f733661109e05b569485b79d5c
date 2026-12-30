@@ -1,0 +1,196 @@
+{
+ "id": "neon-mile",
+ "title": "Neon Mile",
+ "order": 3,
+ "bpm": 124.0,
+ "key": "C major",
+ "phraseBars": 4,
+ "gain": 1.0,
+ "leadFrames": 480,
+ "kit": "velvet-pulse",
+ "worldTitle": "Velvet Pulse",
+ "preset": 3,
+ "phases": [
+  {
+   "id": "phase1",
+   "name": "Empty Street",
+   "bars": 8,
+   "gain": 1.24,
+   "play": 0.42,
+   "chords": [
+    {
+     "center": "C",
+     "bars": 2,
+     "strong": [0, 4, 7],
+     "chime": [0, 2, 4, 7, 9],
+     "root": 0
+    },
+    {
+     "center": "Am",
+     "bars": 2,
+     "strong": [9, 0, 4],
+     "chime": [0, 2, 4, 7, 9],
+     "root": 9
+    },
+    {
+     "center": "C",
+     "bars": 2,
+     "strong": [0, 4, 7],
+     "chime": [0, 2, 4, 7, 9],
+     "root": 0
+    },
+    {
+     "center": "G",
+     "bars": 2,
+     "strong": [7, 11, 2],
+     "chime": [2, 4, 7, 9],
+     "root": 7
+    }
+   ],
+   "stems": {
+    "other": "phase1/other.m4a"
+   }
+  },
+  {
+   "id": "phase2",
+   "name": "Cruise",
+   "bars": 16,
+   "gain": 1.1,
+   "play": 0.56,
+   "chords": [
+    {
+     "center": "C",
+     "bars": 2,
+     "strong": [0, 4, 7],
+     "chime": [0, 2, 4, 7, 9],
+     "root": 0
+    },
+    {
+     "center": "Fmaj7",
+     "bars": 2,
+     "strong": [5, 9, 0],
+     "chime": [0, 2, 7, 9],
+     "root": 5
+    },
+    {
+     "center": "C",
+     "bars": 2,
+     "strong": [0, 4, 7],
+     "chime": [0, 2, 4, 7, 9],
+     "root": 0
+    },
+    {
+     "center": "G",
+     "bars": 2,
+     "strong": [7, 11, 2],
+     "chime": [2, 4, 7, 9],
+     "root": 7
+    },
+    {
+     "center": "C",
+     "bars": 2,
+     "strong": [0, 4, 7],
+     "chime": [0, 2, 4, 7, 9],
+     "root": 0
+    },
+    {
+     "center": "Fmaj7",
+     "bars": 2,
+     "strong": [5, 9, 0],
+     "chime": [0, 2, 7, 9],
+     "root": 5
+    },
+    {
+     "center": "C",
+     "bars": 2,
+     "strong": [0, 4, 7],
+     "chime": [0, 2, 4, 7, 9],
+     "root": 0
+    },
+    {
+     "center": "G",
+     "bars": 2,
+     "strong": [7, 11, 2],
+     "chime": [2, 4, 7, 9],
+     "root": 7
+    }
+   ],
+   "stems": {
+    "drums": "phase2/drums.m4a",
+    "bass": "phase2/bass.m4a",
+    "other": "phase2/other.m4a"
+   }
+  },
+  {
+   "id": "phase3",
+   "name": "Fanfare",
+   "bars": 16,
+   "gain": 1.3,
+   "play": 0.75,
+   "chords": [
+    {
+     "center": "C",
+     "bars": 2,
+     "strong": [0, 4, 7],
+     "chime": [0, 2, 4, 7, 9],
+     "root": 0
+    },
+    {
+     "center": "Fmaj7",
+     "bars": 2,
+     "strong": [5, 9, 0],
+     "chime": [0, 2, 7, 9],
+     "root": 5
+    },
+    {
+     "center": "C",
+     "bars": 2,
+     "strong": [0, 4, 7],
+     "chime": [0, 2, 4, 7, 9],
+     "root": 0
+    },
+    {
+     "center": "G",
+     "bars": 2,
+     "strong": [7, 11, 2],
+     "chime": [2, 4, 7, 9],
+     "root": 7
+    },
+    {
+     "center": "C",
+     "bars": 2,
+     "strong": [0, 4, 7],
+     "chime": [0, 2, 4, 7, 9],
+     "root": 0
+    },
+    {
+     "center": "Fmaj7",
+     "bars": 2,
+     "strong": [5, 9, 0],
+     "chime": [0, 2, 7, 9],
+     "root": 5
+    },
+    {
+     "center": "C",
+     "bars": 2,
+     "strong": [0, 4, 7],
+     "chime": [0, 2, 4, 7, 9],
+     "root": 0
+    },
+    {
+     "center": "G",
+     "bars": 2,
+     "strong": [7, 11, 2],
+     "chime": [2, 4, 7, 9],
+     "root": 7
+    }
+   ],
+   "stems": {
+    "drums": "phase3/drums.m4a",
+    "bass": "phase3/bass.m4a",
+    "vocals": "phase3/vocals.m4a",
+    "other": "phase3/other.m4a"
+   }
+  }
+ ]
+}

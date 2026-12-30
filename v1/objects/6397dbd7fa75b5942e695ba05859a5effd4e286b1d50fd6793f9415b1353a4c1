@@ -1,0 +1,196 @@
+{
+ "id": "meltwater",
+ "title": "Meltwater",
+ "order": 4,
+ "bpm": 140.0,
+ "key": "E major",
+ "phraseBars": 4,
+ "gain": 1.0,
+ "leadFrames": 480,
+ "kit": "glass-horizon",
+ "worldTitle": "Glass Horizon",
+ "preset": 4,
+ "phases": [
+  {
+   "id": "phase1",
+   "name": "Droplets",
+   "bars": 8,
+   "gain": 1,
+   "play": 0.34,
+   "chords": [
+    {
+     "center": "Amaj7",
+     "bars": 2,
+     "strong": [9, 1, 4],
+     "chime": [4, 6, 11, 1],
+     "root": 9
+    },
+    {
+     "center": "E",
+     "bars": 2,
+     "strong": [4, 8, 11],
+     "chime": [4, 6, 8, 11, 1],
+     "root": 4
+    },
+    {
+     "center": "Amaj7",
+     "bars": 2,
+     "strong": [9, 1, 4],
+     "chime": [4, 6, 11, 1],
+     "root": 9
+    },
+    {
+     "center": "E",
+     "bars": 2,
+     "strong": [4, 8, 11],
+     "chime": [4, 6, 8, 11, 1],
+     "root": 4
+    }
+   ],
+   "stems": {
+    "other": "phase1/other.m4a"
+   }
+  },
+  {
+   "id": "phase2",
+   "name": "Glide",
+   "bars": 16,
+   "gain": 1.1,
+   "play": 0.46,
+   "chords": [
+    {
+     "center": "Amaj7",
+     "bars": 2,
+     "strong": [9, 1, 4],
+     "chime": [4, 6, 11, 1],
+     "root": 9
+    },
+    {
+     "center": "E",
+     "bars": 2,
+     "strong": [4, 8, 11],
+     "chime": [4, 6, 8, 11, 1],
+     "root": 4
+    },
+    {
+     "center": "Amaj7",
+     "bars": 2,
+     "strong": [9, 1, 4],
+     "chime": [4, 6, 11, 1],
+     "root": 9
+    },
+    {
+     "center": "E",
+     "bars": 2,
+     "strong": [4, 8, 11],
+     "chime": [4, 6, 8, 11, 1],
+     "root": 4
+    },
+    {
+     "center": "Amaj7",
+     "bars": 2,
+     "strong": [9, 1, 4],
+     "chime": [4, 6, 11, 1],
+     "root": 9
+    },
+    {
+     "center": "E",
+     "bars": 2,
+     "strong": [4, 8, 11],
+     "chime": [4, 6, 8, 11, 1],
+     "root": 4
+    },
+    {
+     "center": "Amaj7",
+     "bars": 2,
+     "strong": [9, 1, 4],
+     "chime": [4, 6, 11, 1],
+     "root": 9
+    },
+    {
+     "center": "E",
+     "bars": 2,
+     "strong": [4, 8, 11],
+     "chime": [4, 6, 8, 11, 1],
+     "root": 4
+    }
+   ],
+   "stems": {
+    "drums": "phase2/drums.m4a",
+    "bass": "phase2/bass.m4a",
+    "other": "phase2/other.m4a"
+   }
+  },
+  {
+   "id": "phase3",
+   "name": "Break Through",
+   "bars": 16,
+   "gain": 1.3,
+   "play": 0.65,
+   "chords": [
+    {
+     "center": "Amaj7",
+     "bars": 2,
+     "strong": [9, 1, 4],
+     "chime": [4, 6, 11, 1],
+     "root": 9
+    },
+    {
+     "center": "E",
+     "bars": 2,
+     "strong": [4, 8, 11],
+     "chime": [4, 6, 8, 11, 1],
+     "root": 4
+    },
+    {
+     "center": "Amaj7",
+     "bars": 2,
+     "strong": [9, 1, 4],
+     "chime": [4, 6, 11, 1],
+     "root": 9
+    },
+    {
+     "center": "E",
+     "bars": 2,
+     "strong": [4, 8, 11],
+     "chime": [4, 6, 8, 11, 1],
+     "root": 4
+    },
+    {
+     "center": "Amaj7",
+     "bars": 2,
+     "strong": [9, 1, 4],
+     "chime": [4, 6, 11, 1],
+     "root": 9
+    },
+    {
+     "center": "E",
+     "bars": 2,
+     "strong": [4, 8, 11],
+     "chime": [4, 6, 8, 11, 1],
+     "root": 4
+    },
+    {
+     "center": "Amaj7",
+     "bars": 2,
+     "strong": [9, 1, 4],
+     "chime": [4, 6, 11, 1],
+     "root": 9
+    },
+    {
+     "center": "E",
+     "bars": 2,
+     "strong": [4, 8, 11],
+     "chime": [4, 6, 8, 11, 1],
+     "root": 4
+    }
+   ],
+   "stems": {
+    "drums": "phase3/drums.m4a",
+    "bass": "phase3/bass.m4a",
+    "vocals": "phase3/vocals.m4a",
+    "other": "phase3/other.m4a"
+   }
+  }
+ ]
+}
