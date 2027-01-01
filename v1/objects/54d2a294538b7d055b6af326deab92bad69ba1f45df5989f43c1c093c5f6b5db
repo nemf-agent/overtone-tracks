@@ -1,0 +1,463 @@
+{
+ "id": "corniche-dusk",
+ "title": "Corniche Dusk",
+ "order": 13,
+ "bpm": 122.0,
+ "key": "A major",
+ "phraseBars": 4,
+ "gain": 1.0,
+ "leadFrames": 480,
+ "kit": "velvet-pulse",
+ "worldTitle": "Velvet Pulse",
+ "preset": 3,
+ "phases": [
+  {
+   "id": "phase1",
+   "name": "Coastal Twilight",
+   "bars": 8,
+   "gain": 1,
+   "play": 0.42,
+   "chords": [
+    {
+     "center": "A",
+     "bars": 1,
+     "strong": [9, 1, 4],
+     "chime": [9, 11, 1, 4, 6],
+     "root": 9
+    },
+    {
+     "center": "Bm",
+     "bars": 1,
+     "strong": [11, 2, 6],
+     "chime": [9, 11, 4, 6],
+     "root": 11
+    },
+    {
+     "center": "E",
+     "bars": 1,
+     "strong": [4, 8, 11],
+     "chime": [11, 1, 4, 6],
+     "root": 4
+    },
+    {
+     "center": "D",
+     "bars": 1,
+     "strong": [2, 6, 9],
+     "chime": [9, 11, 4, 6],
+     "root": 2
+    },
+    {
+     "center": "A",
+     "bars": 1,
+     "strong": [9, 1, 4],
+     "chime": [9, 11, 1, 4, 6],
+     "root": 9
+    },
+    {
+     "center": "Bm",
+     "bars": 1,
+     "strong": [11, 2, 6],
+     "chime": [9, 11, 4, 6],
+     "root": 11
+    },
+    {
+     "center": "E",
+     "bars": 1,
+     "strong": [4, 8, 11],
+     "chime": [11, 1, 4, 6],
+     "root": 4
+    },
+    {
+     "center": "D",
+     "bars": 1,
+     "strong": [2, 6, 9],
+     "chime": [9, 11, 4, 6],
+     "root": 2
+    }
+   ],
+   "stems": {
+    "other": "phase1/other.m4a"
+   }
+  },
+  {
+   "id": "phase2",
+   "name": "Highway Pulse",
+   "bars": 16,
+   "gain": 1.067,
+   "play": 0.513,
+   "chords": [
+    {
+     "center": "A",
+     "bars": 1,
+     "strong": [9, 1, 4],
+     "chime": [9, 11, 1, 4, 6],
+     "root": 9
+    },
+    {
+     "center": "Bm",
+     "bars": 1,
+     "strong": [11, 2, 6],
+     "chime": [9, 11, 4, 6],
+     "root": 11
+    },
+    {
+     "center": "E",
+     "bars": 1,
+     "strong": [4, 8, 11],
+     "chime": [11, 1, 4, 6],
+     "root": 4
+    },
+    {
+     "center": "D",
+     "bars": 1,
+     "strong": [2, 6, 9],
+     "chime": [9, 11, 4, 6],
+     "root": 2
+    },
+    {
+     "center": "A",
+     "bars": 1,
+     "strong": [9, 1, 4],
+     "chime": [9, 11, 1, 4, 6],
+     "root": 9
+    },
+    {
+     "center": "Bm",
+     "bars": 1,
+     "strong": [11, 2, 6],
+     "chime": [9, 11, 4, 6],
+     "root": 11
+    },
+    {
+     "center": "E",
+     "bars": 1,
+     "strong": [4, 8, 11],
+     "chime": [11, 1, 4, 6],
+     "root": 4
+    },
+    {
+     "center": "D",
+     "bars": 1,
+     "strong": [2, 6, 9],
+     "chime": [9, 11, 4, 6],
+     "root": 2
+    },
+    {
+     "center": "A",
+     "bars": 1,
+     "strong": [9, 1, 4],
+     "chime": [9, 11, 1, 4, 6],
+     "root": 9
+    },
+    {
+     "center": "Bm",
+     "bars": 1,
+     "strong": [11, 2, 6],
+     "chime": [9, 11, 4, 6],
+     "root": 11
+    },
+    {
+     "center": "E",
+     "bars": 1,
+     "strong": [4, 8, 11],
+     "chime": [11, 1, 4, 6],
+     "root": 4
+    },
+    {
+     "center": "D",
+     "bars": 1,
+     "strong": [2, 6, 9],
+     "chime": [9, 11, 4, 6],
+     "root": 2
+    },
+    {
+     "center": "A",
+     "bars": 1,
+     "strong": [9, 1, 4],
+     "chime": [9, 11, 1, 4, 6],
+     "root": 9
+    },
+    {
+     "center": "Bm",
+     "bars": 1,
+     "strong": [11, 2, 6],
+     "chime": [9, 11, 4, 6],
+     "root": 11
+    },
+    {
+     "center": "E",
+     "bars": 1,
+     "strong": [4, 8, 11],
+     "chime": [11, 1, 4, 6],
+     "root": 4
+    },
+    {
+     "center": "D",
+     "bars": 1,
+     "strong": [2, 6, 9],
+     "chime": [9, 11, 4, 6],
+     "root": 2
+    }
+   ],
+   "stems": {
+    "drums": "phase2/drums.m4a",
+    "bass": "phase2/bass.m4a",
+    "other": "phase2/other.m4a"
+   }
+  },
+  {
+   "id": "phase3",
+   "name": "Corniche Dusk",
+   "bars": 16,
+   "gain": 1.167,
+   "play": 0.623,
+   "chords": [
+    {
+     "center": "D",
+     "bars": 1,
+     "strong": [2, 6, 9],
+     "chime": [9, 11, 4, 6],
+     "root": 2
+    },
+    {
+     "center": "A",
+     "bars": 1,
+     "strong": [9, 1, 4],
+     "chime": [9, 11, 1, 4, 6],
+     "root": 9
+    },
+    {
+     "center": "Bm7",
+     "bars": 1,
+     "strong": [11, 2, 6, 9],
+     "chime": [9, 11, 4, 6],
+     "root": 11
+    },
+    {
+     "center": "E",
+     "bars": 1,
+     "strong": [4, 8, 11],
+     "chime": [11, 1, 4, 6],
+     "root": 4
+    },
+    {
+     "center": "D",
+     "bars": 1,
+     "strong": [2, 6, 9],
+     "chime": [9, 11, 4, 6],
+     "root": 2
+    },
+    {
+     "center": "A",
+     "bars": 1,
+     "strong": [9, 1, 4],
+     "chime": [9, 11, 1, 4, 6],
+     "root": 9
+    },
+    {
+     "center": "Bm7",
+     "bars": 1,
+     "strong": [11, 2, 6, 9],
+     "chime": [9, 11, 4, 6],
+     "root": 11
+    },
+    {
+     "center": "E",
+     "bars": 1,
+     "strong": [4, 8, 11],
+     "chime": [11, 1, 4, 6],
+     "root": 4
+    },
+    {
+     "center": "D",
+     "bars": 1,
+     "strong": [2, 6, 9],
+     "chime": [9, 11, 4, 6],
+     "root": 2
+    },
+    {
+     "center": "A",
+     "bars": 1,
+     "strong": [9, 1, 4],
+     "chime": [9, 11, 1, 4, 6],
+     "root": 9
+    },
+    {
+     "center": "Bm7",
+     "bars": 1,
+     "strong": [11, 2, 6, 9],
+     "chime": [9, 11, 4, 6],
+     "root": 11
+    },
+    {
+     "center": "E",
+     "bars": 1,
+     "strong": [4, 8, 11],
+     "chime": [11, 1, 4, 6],
+     "root": 4
+    },
+    {
+     "center": "D",
+     "bars": 1,
+     "strong": [2, 6, 9],
+     "chime": [9, 11, 4, 6],
+     "root": 2
+    },
+    {
+     "center": "A",
+     "bars": 1,
+     "strong": [9, 1, 4],
+     "chime": [9, 11, 1, 4, 6],
+     "root": 9
+    },
+    {
+     "center": "Bm7",
+     "bars": 1,
+     "strong": [11, 2, 6, 9],
+     "chime": [9, 11, 4, 6],
+     "root": 11
+    },
+    {
+     "center": "E",
+     "bars": 1,
+     "strong": [4, 8, 11],
+     "chime": [11, 1, 4, 6],
+     "root": 4
+    }
+   ],
+   "stems": {
+    "drums": "phase3/drums.m4a",
+    "bass": "phase3/bass.m4a",
+    "vocals": "phase3/vocals.m4a",
+    "other": "phase3/other.m4a"
+   }
+  },
+  {
+   "id": "phase4",
+   "name": "Horizon Line",
+   "bars": 16,
+   "gain": 1.3,
+   "play": 0.75,
+   "chords": [
+    {
+     "center": "D",
+     "bars": 1,
+     "strong": [2, 6, 9],
+     "chime": [9, 11, 4, 6],
+     "root": 2
+    },
+    {
+     "center": "A",
+     "bars": 1,
+     "strong": [9, 1, 4],
+     "chime": [9, 11, 1, 4, 6],
+     "root": 9
+    },
+    {
+     "center": "Bm7",
+     "bars": 1,
+     "strong": [11, 2, 6, 9],
+     "chime": [9, 11, 4, 6],
+     "root": 11
+    },
+    {
+     "center": "E",
+     "bars": 1,
+     "strong": [4, 8, 11],
+     "chime": [11, 1, 4, 6],
+     "root": 4
+    },
+    {
+     "center": "D",
+     "bars": 1,
+     "strong": [2, 6, 9],
+     "chime": [9, 11, 4, 6],
+     "root": 2
+    },
+    {
+     "center": "A",
+     "bars": 1,
+     "strong": [9, 1, 4],
+     "chime": [9, 11, 1, 4, 6],
+     "root": 9
+    },
+    {
+     "center": "Bm7",
+     "bars": 1,
+     "strong": [11, 2, 6, 9],
+     "chime": [9, 11, 4, 6],
+     "root": 11
+    },
+    {
+     "center": "E",
+     "bars": 1,
+     "strong": [4, 8, 11],
+     "chime": [11, 1, 4, 6],
+     "root": 4
+    },
+    {
+     "center": "D",
+     "bars": 1,
+     "strong": [2, 6, 9],
+     "chime": [9, 11, 4, 6],
+     "root": 2
+    },
+    {
+     "center": "A",
+     "bars": 1,
+     "strong": [9, 1, 4],
+     "chime": [9, 11, 1, 4, 6],
+     "root": 9
+    },
+    {
+     "center": "Bm7",
+     "bars": 1,
+     "strong": [11, 2, 6, 9],
+     "chime": [9, 11, 4, 6],
+     "root": 11
+    },
+    {
+     "center": "E",
+     "bars": 1,
+     "strong": [4, 8, 11],
+     "chime": [11, 1, 4, 6],
+     "root": 4
+    },
+    {
+     "center": "D",
+     "bars": 1,
+     "strong": [2, 6, 9],
+     "chime": [9, 11, 4, 6],
+     "root": 2
+    },
+    {
+     "center": "A",
+     "bars": 1,
+     "strong": [9, 1, 4],
+     "chime": [9, 11, 1, 4, 6],
+     "root": 9
+    },
+    {
+     "center": "Bm7",
+     "bars": 1,
+     "strong": [11, 2, 6, 9],
+     "chime": [9, 11, 4, 6],
+     "root": 11
+    },
+    {
+     "center": "E",
+     "bars": 1,
+     "strong": [4, 8, 11],
+     "chime": [11, 1, 4, 6],
+     "root": 4
+    }
+   ],
+   "stems": {
+    "drums": "phase4/drums.m4a",
+    "bass": "phase4/bass.m4a",
+    "vocals": "phase4/vocals.m4a",
+    "other": "phase4/other.m4a"
+   }
+  }
+ ]
+}

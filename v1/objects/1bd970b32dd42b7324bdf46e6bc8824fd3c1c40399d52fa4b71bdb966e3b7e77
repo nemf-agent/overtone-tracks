@@ -1,0 +1,372 @@
+{
+ "id": "star-caravan",
+ "title": "Star Caravan",
+ "order": 8,
+ "bpm": 125.0,
+ "key": "C minor",
+ "phraseBars": 4,
+ "gain": 1.0,
+ "leadFrames": 480,
+ "kit": "desert-astrolabe",
+ "worldTitle": "Desert Astrolabe",
+ "world": {
+  "name": "Starlit desert temple and brass astrolabe",
+  "floor": "petal",
+  "sky": "rings",
+  "walls": "arc",
+  "pillarSides": 8,
+  "palettes": [
+   {
+    "a": [0.85, 0.6, 0.22],
+    "b": [0.89, 0.58, 0.52],
+    "base": [0.012, 0.016, 0.066]
+   },
+   {
+    "a": [0.28, 0.42, 0.95],
+    "b": [1.0, 0.82, 0.46],
+    "base": [0.008, 0.014, 0.062]
+   },
+   {
+    "a": [0.9, 0.45, 0.4],
+    "b": [1.0, 0.86, 0.6],
+    "base": [0.04, 0.018, 0.04]
+   },
+   {
+    "a": [1.0, 0.72, 0.26],
+    "b": [0.62, 0.74, 1.0],
+    "base": [0.03, 0.022, 0.05]
+   }
+  ],
+  "ground": "dark",
+  "accent": [1.0, 0.945, 0.788],
+  "shadow": [0.031, 0.043, 0.141],
+  "wall": {
+   "motif": "sacred_geometry_equalizer",
+   "stem": "bass"
+  },
+  "wave": {
+   "motif": "golden_sand_waves",
+   "stem": "drums",
+   "steps": [0, 4, 8, 12]
+  },
+  "boost": {
+   "motif": "oasis_astrolabe_rings",
+   "stem": "vocals"
+  },
+  "motes": {
+   "motif": "stardust_motes",
+   "stem": "other"
+  }
+ },
+ "phases": [
+  {
+   "id": "phase1",
+   "name": "Lone Oud",
+   "bars": 8,
+   "gain": 1,
+   "play": 0.42,
+   "chords": [
+    {
+     "center": "Cm7",
+     "bars": 2,
+     "strong": [0, 3, 7, 10],
+     "chime": [0, 3, 5, 7, 10],
+     "root": 0
+    },
+    {
+     "center": "Ab",
+     "bars": 2,
+     "strong": [8, 0, 3],
+     "chime": [0, 3, 5, 10],
+     "root": 8
+    },
+    {
+     "center": "Fm7",
+     "bars": 2,
+     "strong": [5, 8, 0, 3],
+     "chime": [0, 3, 5, 10],
+     "root": 5
+    },
+    {
+     "center": "Gm7",
+     "bars": 2,
+     "strong": [7, 10, 2, 5],
+     "chime": [0, 5, 7, 10],
+     "root": 7
+    }
+   ],
+   "stems": {
+    "bass": "phase1/bass.m4a",
+    "other": "phase1/other.m4a"
+   }
+  },
+  {
+   "id": "phase2",
+   "name": "Caravan",
+   "bars": 16,
+   "gain": 1.067,
+   "play": 0.513,
+   "chords": [
+    {
+     "center": "Cm7",
+     "bars": 2,
+     "strong": [0, 3, 7, 10],
+     "chime": [0, 3, 5, 7, 10],
+     "root": 0
+    },
+    {
+     "center": "Ab",
+     "bars": 2,
+     "strong": [8, 0, 3],
+     "chime": [0, 3, 5, 10],
+     "root": 8
+    },
+    {
+     "center": "Fm7",
+     "bars": 2,
+     "strong": [5, 8, 0, 3],
+     "chime": [0, 3, 5, 10],
+     "root": 5
+    },
+    {
+     "center": "Gm7",
+     "bars": 2,
+     "strong": [7, 10, 2, 5],
+     "chime": [0, 5, 7, 10],
+     "root": 7
+    },
+    {
+     "center": "Cm7",
+     "bars": 2,
+     "strong": [0, 3, 7, 10],
+     "chime": [0, 3, 5, 7, 10],
+     "root": 0
+    },
+    {
+     "center": "Ab",
+     "bars": 2,
+     "strong": [8, 0, 3],
+     "chime": [0, 3, 5, 10],
+     "root": 8
+    },
+    {
+     "center": "Fm7",
+     "bars": 2,
+     "strong": [5, 8, 0, 3],
+     "chime": [0, 3, 5, 10],
+     "root": 5
+    },
+    {
+     "center": "Gm7",
+     "bars": 2,
+     "strong": [7, 10, 2, 5],
+     "chime": [0, 5, 7, 10],
+     "root": 7
+    }
+   ],
+   "stems": {
+    "drums": "phase2/drums.m4a",
+    "bass": "phase2/bass.m4a",
+    "other": "phase2/other.m4a"
+   }
+  },
+  {
+   "id": "phase3",
+   "name": "Star Caravan",
+   "bars": 16,
+   "gain": 1.167,
+   "play": 0.623,
+   "chords": [
+    {
+     "center": "Cm7",
+     "bars": 1,
+     "strong": [0, 3, 7, 10],
+     "chime": [0, 3, 5, 7, 10],
+     "root": 0
+    },
+    {
+     "center": "Ab",
+     "bars": 1,
+     "strong": [8, 0, 3],
+     "chime": [0, 3, 5, 10],
+     "root": 8
+    },
+    {
+     "center": "Gm7",
+     "bars": 2,
+     "strong": [7, 10, 2, 5],
+     "chime": [0, 5, 7, 10],
+     "root": 7
+    },
+    {
+     "center": "Cm7",
+     "bars": 1,
+     "strong": [0, 3, 7, 10],
+     "chime": [0, 3, 5, 7, 10],
+     "root": 0
+    },
+    {
+     "center": "Ab",
+     "bars": 1,
+     "strong": [8, 0, 3],
+     "chime": [0, 3, 5, 10],
+     "root": 8
+    },
+    {
+     "center": "Gm7",
+     "bars": 2,
+     "strong": [7, 10, 2, 5],
+     "chime": [0, 5, 7, 10],
+     "root": 7
+    },
+    {
+     "center": "Fm7",
+     "bars": 1,
+     "strong": [5, 8, 0, 3],
+     "chime": [0, 3, 5, 10],
+     "root": 5
+    },
+    {
+     "center": "Bb",
+     "bars": 1,
+     "strong": [10, 2, 5],
+     "chime": [0, 5, 7, 10],
+     "root": 10
+    },
+    {
+     "center": "Eb",
+     "bars": 2,
+     "strong": [3, 7, 10],
+     "chime": [0, 3, 5, 7, 10],
+     "root": 3
+    },
+    {
+     "center": "Ab",
+     "bars": 1,
+     "strong": [8, 0, 3],
+     "chime": [0, 3, 5, 10],
+     "root": 8
+    },
+    {
+     "center": "Bb",
+     "bars": 1,
+     "strong": [10, 2, 5],
+     "chime": [0, 5, 7, 10],
+     "root": 10
+    },
+    {
+     "center": "Cm7",
+     "bars": 2,
+     "strong": [0, 3, 7, 10],
+     "chime": [0, 3, 5, 7, 10],
+     "root": 0
+    }
+   ],
+   "stems": {
+    "drums": "phase3/drums.m4a",
+    "bass": "phase3/bass.m4a",
+    "vocals": "phase3/vocals.m4a",
+    "other": "phase3/other.m4a"
+   }
+  },
+  {
+   "id": "phase4",
+   "name": "Celestial Whirl",
+   "bars": 16,
+   "gain": 1.3,
+   "play": 0.75,
+   "chords": [
+    {
+     "center": "Cm7",
+     "bars": 1,
+     "strong": [0, 3, 7, 10],
+     "chime": [0, 3, 5, 7, 10],
+     "root": 0
+    },
+    {
+     "center": "Ab",
+     "bars": 1,
+     "strong": [8, 0, 3],
+     "chime": [0, 3, 5, 10],
+     "root": 8
+    },
+    {
+     "center": "Gm7",
+     "bars": 2,
+     "strong": [7, 10, 2, 5],
+     "chime": [0, 5, 7, 10],
+     "root": 7
+    },
+    {
+     "center": "Cm7",
+     "bars": 1,
+     "strong": [0, 3, 7, 10],
+     "chime": [0, 3, 5, 7, 10],
+     "root": 0
+    },
+    {
+     "center": "Ab",
+     "bars": 1,
+     "strong": [8, 0, 3],
+     "chime": [0, 3, 5, 10],
+     "root": 8
+    },
+    {
+     "center": "Gm7",
+     "bars": 2,
+     "strong": [7, 10, 2, 5],
+     "chime": [0, 5, 7, 10],
+     "root": 7
+    },
+    {
+     "center": "Fm7",
+     "bars": 1,
+     "strong": [5, 8, 0, 3],
+     "chime": [0, 3, 5, 10],
+     "root": 5
+    },
+    {
+     "center": "Bb",
+     "bars": 1,
+     "strong": [10, 2, 5],
+     "chime": [0, 5, 7, 10],
+     "root": 10
+    },
+    {
+     "center": "Eb",
+     "bars": 2,
+     "strong": [3, 7, 10],
+     "chime": [0, 3, 5, 7, 10],
+     "root": 3
+    },
+    {
+     "center": "Ab",
+     "bars": 1,
+     "strong": [8, 0, 3],
+     "chime": [0, 3, 5, 10],
+     "root": 8
+    },
+    {
+     "center": "Bb",
+     "bars": 1,
+     "strong": [10, 2, 5],
+     "chime": [0, 5, 7, 10],
+     "root": 10
+    },
+    {
+     "center": "Cm7",
+     "bars": 2,
+     "strong": [0, 3, 7, 10],
+     "chime": [0, 3, 5, 7, 10],
+     "root": 0
+    }
+   ],
+   "stems": {
+    "drums": "phase4/drums.m4a",
+    "bass": "phase4/bass.m4a",
+    "vocals": "phase4/vocals.m4a",
+    "other": "phase4/other.m4a"
+   }
+  }
+ ]
+}

@@ -1,0 +1,400 @@
+{
+ "id": "coral-parade",
+ "title": "Coral Parade",
+ "order": 10,
+ "bpm": 116.0,
+ "key": "F major",
+ "phraseBars": 4,
+ "gain": 1.0,
+ "leadFrames": 480,
+ "kit": "sunlit-reef",
+ "worldTitle": "Sunlit Reef",
+ "world": {
+  "name": "Sunlit turquoise coral reef",
+  "floor": "petal",
+  "sky": "aurora",
+  "walls": "arc",
+  "pillarSides": 6,
+  "palettes": [
+   {
+    "a": [1.0, 0.56, 0.45],
+    "b": [0.07, 0.66, 0.72],
+    "base": [0.56, 0.9, 0.88]
+   },
+   {
+    "a": [0.98, 0.7, 0.3],
+    "b": [0.05, 0.52, 0.78],
+    "base": [0.6, 0.9, 0.96]
+   },
+   {
+    "a": [1.0, 0.42, 0.5],
+    "b": [0.1, 0.62, 0.6],
+    "base": [0.98, 0.86, 0.78]
+   },
+   {
+    "a": [1.0, 0.62, 0.36],
+    "b": [0.06, 0.48, 0.7],
+    "base": [0.98, 0.95, 0.76]
+   }
+  ],
+  "ground": "light",
+  "accent": [1.0, 0.831, 0.369],
+  "shadow": [0.043, 0.431, 0.498],
+  "wall": {
+   "motif": "swaying_coral_prisms",
+   "stem": "bass"
+  },
+  "wave": {
+   "motif": "caustic_water_rings",
+   "stem": "drums",
+   "steps": [0, 4, 8, 12]
+  },
+  "boost": {
+   "motif": "reef_bloom",
+   "stem": "vocals"
+  },
+  "motes": {
+   "motif": "shimmering_bubbles",
+   "stem": "other"
+  }
+ },
+ "phases": [
+  {
+   "id": "phase1",
+   "name": "Barefoot",
+   "bars": 8,
+   "gain": 1,
+   "play": 0.42,
+   "chords": [
+    {
+     "center": "F",
+     "bars": 1,
+     "strong": [5, 9, 0],
+     "chime": [5, 7, 9, 0, 2],
+     "root": 5
+    },
+    {
+     "center": "Dm7",
+     "bars": 1,
+     "strong": [2, 5, 9, 0],
+     "chime": [5, 7, 9, 0, 2],
+     "root": 2
+    },
+    {
+     "center": "Gm7",
+     "bars": 1,
+     "strong": [7, 10, 2, 5],
+     "chime": [5, 7, 0, 2],
+     "root": 7
+    },
+    {
+     "center": "C",
+     "bars": 1,
+     "strong": [0, 4, 7],
+     "chime": [7, 9, 0, 2],
+     "root": 0
+    },
+    {
+     "center": "F",
+     "bars": 1,
+     "strong": [5, 9, 0],
+     "chime": [5, 7, 9, 0, 2],
+     "root": 5
+    },
+    {
+     "center": "Dm7",
+     "bars": 1,
+     "strong": [2, 5, 9, 0],
+     "chime": [5, 7, 9, 0, 2],
+     "root": 2
+    },
+    {
+     "center": "Gm7",
+     "bars": 1,
+     "strong": [7, 10, 2, 5],
+     "chime": [5, 7, 0, 2],
+     "root": 7
+    },
+    {
+     "center": "C",
+     "bars": 1,
+     "strong": [0, 4, 7],
+     "chime": [7, 9, 0, 2],
+     "root": 0
+    }
+   ],
+   "stems": {
+    "bass": "phase1/bass.m4a",
+    "other": "phase1/other.m4a"
+   }
+  },
+  {
+   "id": "phase2",
+   "name": "Slap Tide",
+   "bars": 16,
+   "gain": 1.067,
+   "play": 0.513,
+   "chords": [
+    {
+     "center": "F",
+     "bars": 1,
+     "strong": [5, 9, 0],
+     "chime": [5, 7, 9, 0, 2],
+     "root": 5
+    },
+    {
+     "center": "Dm7",
+     "bars": 1,
+     "strong": [2, 5, 9, 0],
+     "chime": [5, 7, 9, 0, 2],
+     "root": 2
+    },
+    {
+     "center": "Gm7",
+     "bars": 1,
+     "strong": [7, 10, 2, 5],
+     "chime": [5, 7, 0, 2],
+     "root": 7
+    },
+    {
+     "center": "C",
+     "bars": 1,
+     "strong": [0, 4, 7],
+     "chime": [7, 9, 0, 2],
+     "root": 0
+    },
+    {
+     "center": "F",
+     "bars": 1,
+     "strong": [5, 9, 0],
+     "chime": [5, 7, 9, 0, 2],
+     "root": 5
+    },
+    {
+     "center": "Dm7",
+     "bars": 1,
+     "strong": [2, 5, 9, 0],
+     "chime": [5, 7, 9, 0, 2],
+     "root": 2
+    },
+    {
+     "center": "Gm7",
+     "bars": 1,
+     "strong": [7, 10, 2, 5],
+     "chime": [5, 7, 0, 2],
+     "root": 7
+    },
+    {
+     "center": "C",
+     "bars": 1,
+     "strong": [0, 4, 7],
+     "chime": [7, 9, 0, 2],
+     "root": 0
+    },
+    {
+     "center": "F",
+     "bars": 1,
+     "strong": [5, 9, 0],
+     "chime": [5, 7, 9, 0, 2],
+     "root": 5
+    },
+    {
+     "center": "Bb",
+     "bars": 1,
+     "strong": [10, 2, 5],
+     "chime": [5, 7, 0, 2],
+     "root": 10
+    },
+    {
+     "center": "Am7",
+     "bars": 1,
+     "strong": [9, 0, 4, 7],
+     "chime": [7, 9, 0, 2],
+     "root": 9
+    },
+    {
+     "center": "Gm7",
+     "bars": 1,
+     "strong": [7, 10, 2, 5],
+     "chime": [5, 7, 0, 2],
+     "root": 7
+    },
+    {
+     "center": "F",
+     "bars": 1,
+     "strong": [5, 9, 0],
+     "chime": [5, 7, 9, 0, 2],
+     "root": 5
+    },
+    {
+     "center": "Bb",
+     "bars": 1,
+     "strong": [10, 2, 5],
+     "chime": [5, 7, 0, 2],
+     "root": 10
+    },
+    {
+     "center": "Am7",
+     "bars": 1,
+     "strong": [9, 0, 4, 7],
+     "chime": [7, 9, 0, 2],
+     "root": 9
+    },
+    {
+     "center": "Gm7",
+     "bars": 1,
+     "strong": [7, 10, 2, 5],
+     "chime": [5, 7, 0, 2],
+     "root": 7
+    }
+   ],
+   "stems": {
+    "drums": "phase2/drums.m4a",
+    "bass": "phase2/bass.m4a",
+    "other": "phase2/other.m4a"
+   }
+  },
+  {
+   "id": "phase3",
+   "name": "Coral Parade",
+   "bars": 8,
+   "gain": 1.167,
+   "play": 0.623,
+   "chords": [
+    {
+     "center": "Bb",
+     "bars": 1,
+     "strong": [10, 2, 5],
+     "chime": [5, 7, 0, 2],
+     "root": 10
+    },
+    {
+     "center": "Am7",
+     "bars": 1,
+     "strong": [9, 0, 4, 7],
+     "chime": [7, 9, 0, 2],
+     "root": 9
+    },
+    {
+     "center": "Gm7",
+     "bars": 1,
+     "strong": [7, 10, 2, 5],
+     "chime": [5, 7, 0, 2],
+     "root": 7
+    },
+    {
+     "center": "Dm7",
+     "bars": 1,
+     "strong": [2, 5, 9, 0],
+     "chime": [5, 7, 9, 0, 2],
+     "root": 2
+    },
+    {
+     "center": "Bb",
+     "bars": 1,
+     "strong": [10, 2, 5],
+     "chime": [5, 7, 0, 2],
+     "root": 10
+    },
+    {
+     "center": "Am7",
+     "bars": 1,
+     "strong": [9, 0, 4, 7],
+     "chime": [7, 9, 0, 2],
+     "root": 9
+    },
+    {
+     "center": "Gm7",
+     "bars": 1,
+     "strong": [7, 10, 2, 5],
+     "chime": [5, 7, 0, 2],
+     "root": 7
+    },
+    {
+     "center": "Dm7",
+     "bars": 1,
+     "strong": [2, 5, 9, 0],
+     "chime": [5, 7, 9, 0, 2],
+     "root": 2
+    }
+   ],
+   "stems": {
+    "drums": "phase3/drums.m4a",
+    "bass": "phase3/bass.m4a",
+    "vocals": "phase3/vocals.m4a",
+    "other": "phase3/other.m4a"
+   }
+  },
+  {
+   "id": "phase4",
+   "name": "Sunlit Carnival",
+   "bars": 8,
+   "gain": 1.3,
+   "play": 0.75,
+   "chords": [
+    {
+     "center": "Bb",
+     "bars": 1,
+     "strong": [10, 2, 5],
+     "chime": [5, 7, 0, 2],
+     "root": 10
+    },
+    {
+     "center": "Am7",
+     "bars": 1,
+     "strong": [9, 0, 4, 7],
+     "chime": [7, 9, 0, 2],
+     "root": 9
+    },
+    {
+     "center": "Gm7",
+     "bars": 1,
+     "strong": [7, 10, 2, 5],
+     "chime": [5, 7, 0, 2],
+     "root": 7
+    },
+    {
+     "center": "Dm7",
+     "bars": 1,
+     "strong": [2, 5, 9, 0],
+     "chime": [5, 7, 9, 0, 2],
+     "root": 2
+    },
+    {
+     "center": "Bb",
+     "bars": 1,
+     "strong": [10, 2, 5],
+     "chime": [5, 7, 0, 2],
+     "root": 10
+    },
+    {
+     "center": "Am7",
+     "bars": 1,
+     "strong": [9, 0, 4, 7],
+     "chime": [7, 9, 0, 2],
+     "root": 9
+    },
+    {
+     "center": "Gm7",
+     "bars": 1,
+     "strong": [7, 10, 2, 5],
+     "chime": [5, 7, 0, 2],
+     "root": 7
+    },
+    {
+     "center": "Dm7",
+     "bars": 1,
+     "strong": [2, 5, 9, 0],
+     "chime": [5, 7, 9, 0, 2],
+     "root": 2
+    }
+   ],
+   "stems": {
+    "drums": "phase4/drums.m4a",
+    "bass": "phase4/bass.m4a",
+    "vocals": "phase4/vocals.m4a",
+    "other": "phase4/other.m4a"
+   }
+  }
+ ]
+}
