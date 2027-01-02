@@ -1,0 +1,391 @@
+{
+ "id": "sunken-bell",
+ "title": "Sunken Bell",
+ "order": 11,
+ "bpm": 95.0,
+ "key": "F minor",
+ "phraseBars": 4,
+ "gain": 1.0,
+ "leadFrames": 480,
+ "kit": "glass-horizon",
+ "worldTitle": "Drowned Carillon",
+ "world": {
+  "name": "A bell tower under a green harbour",
+  "floor": "petal",
+  "sky": "aurora",
+  "walls": "arc",
+  "pillarSides": 8,
+  "palettes": [
+   {
+    "a": [0.03, 0.5, 0.44],
+    "b": [0.66, 0.9, 0.5],
+    "base": [0.004, 0.026, 0.026]
+   },
+   {
+    "a": [0.04, 0.42, 0.58],
+    "b": [0.5, 0.95, 0.7],
+    "base": [0.004, 0.02, 0.04]
+   },
+   {
+    "a": [0.16, 0.36, 0.72],
+    "b": [0.78, 0.92, 0.56],
+    "base": [0.01, 0.018, 0.048]
+   },
+   {
+    "a": [0.06, 0.66, 0.48],
+    "b": [0.92, 0.96, 0.58],
+    "base": [0.006, 0.036, 0.03]
+   }
+  ],
+  "ground": "dark",
+  "accent": [0.96, 0.82, 0.48],
+  "shadow": [0.008, 0.03, 0.034],
+  "wall": {
+   "motif": "organ_pipe_prisms",
+   "stem": "bass"
+  },
+  "wave": {
+   "motif": "plain",
+   "stem": "drums",
+   "steps": [0, 8]
+  },
+  "boost": {
+   "motif": "ice_glass_prism_well",
+   "stem": "vocals"
+  },
+  "motes": {
+   "motif": "stars",
+   "stem": "other"
+  }
+ },
+ "phases": [
+  {
+   "id": "phase1",
+   "name": "Quiet Harbor",
+   "bars": 8,
+   "gain": 1,
+   "play": 0.42,
+   "chords": [
+    {
+     "center": "Fm",
+     "bars": 1,
+     "strong": [5, 8, 0],
+     "chime": [5, 8, 10, 0, 3],
+     "root": 5
+    },
+    {
+     "center": "Bbm",
+     "bars": 1,
+     "strong": [10, 1, 5],
+     "chime": [5, 8, 10, 3],
+     "root": 10
+    },
+    {
+     "center": "Eb",
+     "bars": 2,
+     "strong": [3, 7, 10],
+     "chime": [5, 10, 0, 3],
+     "root": 3
+    },
+    {
+     "center": "Fm",
+     "bars": 1,
+     "strong": [5, 8, 0],
+     "chime": [5, 8, 10, 0, 3],
+     "root": 5
+    },
+    {
+     "center": "Bbm",
+     "bars": 1,
+     "strong": [10, 1, 5],
+     "chime": [5, 8, 10, 3],
+     "root": 10
+    },
+    {
+     "center": "Eb",
+     "bars": 2,
+     "strong": [3, 7, 10],
+     "chime": [5, 10, 0, 3],
+     "root": 3
+    }
+   ],
+   "stems": {
+    "bass": "phase1/bass.m4a",
+    "other": "phase1/other.m4a"
+   }
+  },
+  {
+   "id": "phase2",
+   "name": "Footsteps",
+   "bars": 8,
+   "gain": 1.067,
+   "play": 0.513,
+   "chords": [
+    {
+     "center": "Fm",
+     "bars": 1,
+     "strong": [5, 8, 0],
+     "chime": [5, 8, 10, 0, 3],
+     "root": 5
+    },
+    {
+     "center": "Bbm",
+     "bars": 1,
+     "strong": [10, 1, 5],
+     "chime": [5, 8, 10, 3],
+     "root": 10
+    },
+    {
+     "center": "Eb",
+     "bars": 2,
+     "strong": [3, 7, 10],
+     "chime": [5, 10, 0, 3],
+     "root": 3
+    },
+    {
+     "center": "Fm",
+     "bars": 1,
+     "strong": [5, 8, 0],
+     "chime": [5, 8, 10, 0, 3],
+     "root": 5
+    },
+    {
+     "center": "Bbm",
+     "bars": 1,
+     "strong": [10, 1, 5],
+     "chime": [5, 8, 10, 3],
+     "root": 10
+    },
+    {
+     "center": "Eb",
+     "bars": 2,
+     "strong": [3, 7, 10],
+     "chime": [5, 10, 0, 3],
+     "root": 3
+    }
+   ],
+   "stems": {
+    "drums": "phase2/drums.m4a",
+    "bass": "phase2/bass.m4a",
+    "other": "phase2/other.m4a"
+   }
+  },
+  {
+   "id": "phase3",
+   "name": "Sunken Bell",
+   "bars": 16,
+   "gain": 1.167,
+   "play": 0.623,
+   "chords": [
+    {
+     "center": "Fm",
+     "bars": 1,
+     "strong": [5, 8, 0],
+     "chime": [5, 8, 10, 0, 3],
+     "root": 5
+    },
+    {
+     "center": "Bbm",
+     "bars": 1,
+     "strong": [10, 1, 5],
+     "chime": [5, 8, 10, 3],
+     "root": 10
+    },
+    {
+     "center": "Eb",
+     "bars": 2,
+     "strong": [3, 7, 10],
+     "chime": [5, 10, 0, 3],
+     "root": 3
+    },
+    {
+     "center": "Fm",
+     "bars": 1,
+     "strong": [5, 8, 0],
+     "chime": [5, 8, 10, 0, 3],
+     "root": 5
+    },
+    {
+     "center": "Bbm",
+     "bars": 1,
+     "strong": [10, 1, 5],
+     "chime": [5, 8, 10, 3],
+     "root": 10
+    },
+    {
+     "center": "Eb",
+     "bars": 2,
+     "strong": [3, 7, 10],
+     "chime": [5, 10, 0, 3],
+     "root": 3
+    },
+    {
+     "center": "Fm",
+     "bars": 1,
+     "strong": [5, 8, 0],
+     "chime": [5, 8, 10, 0, 3],
+     "root": 5
+    },
+    {
+     "center": "Bbm",
+     "bars": 1,
+     "strong": [10, 1, 5],
+     "chime": [5, 8, 10, 3],
+     "root": 10
+    },
+    {
+     "center": "Eb",
+     "bars": 2,
+     "strong": [3, 7, 10],
+     "chime": [5, 10, 0, 3],
+     "root": 3
+    },
+    {
+     "center": "Cm7",
+     "bars": 1,
+     "strong": [0, 3, 7, 10],
+     "chime": [5, 10, 0, 3],
+     "root": 0
+    },
+    {
+     "center": "Ab",
+     "bars": 1,
+     "strong": [8, 0, 3],
+     "chime": [5, 8, 10, 0, 3],
+     "root": 8
+    },
+    {
+     "center": "Bbm",
+     "bars": 2,
+     "strong": [10, 1, 5],
+     "chime": [5, 8, 10, 3],
+     "root": 10
+    }
+   ],
+   "stems": {
+    "drums": "phase3/drums.m4a",
+    "bass": "phase3/bass.m4a",
+    "vocals": "phase3/vocals.m4a",
+    "other": "phase3/other.m4a"
+   }
+  },
+  {
+   "id": "phase4",
+   "name": "High Tide",
+   "bars": 16,
+   "gain": 1.3,
+   "play": 0.75,
+   "chords": [
+    {
+     "center": "Fm",
+     "bars": 1,
+     "strong": [5, 8, 0],
+     "chime": [5, 8, 10, 0, 3],
+     "root": 5
+    },
+    {
+     "center": "Bbm",
+     "bars": 1,
+     "strong": [10, 1, 5],
+     "chime": [5, 8, 10, 3],
+     "root": 10
+    },
+    {
+     "center": "Eb",
+     "bars": 2,
+     "strong": [3, 7, 10],
+     "chime": [5, 10, 0, 3],
+     "root": 3
+    },
+    {
+     "center": "Fm",
+     "bars": 1,
+     "strong": [5, 8, 0],
+     "chime": [5, 8, 10, 0, 3],
+     "root": 5
+    },
+    {
+     "center": "Bbm",
+     "bars": 1,
+     "strong": [10, 1, 5],
+     "chime": [5, 8, 10, 3],
+     "root": 10
+    },
+    {
+     "center": "Eb",
+     "bars": 2,
+     "strong": [3, 7, 10],
+     "chime": [5, 10, 0, 3],
+     "root": 3
+    },
+    {
+     "center": "Fm",
+     "bars": 1,
+     "strong": [5, 8, 0],
+     "chime": [5, 8, 10, 0, 3],
+     "root": 5
+    },
+    {
+     "center": "Bbm",
+     "bars": 1,
+     "strong": [10, 1, 5],
+     "chime": [5, 8, 10, 3],
+     "root": 10
+    },
+    {
+     "center": "Eb",
+     "bars": 2,
+     "strong": [3, 7, 10],
+     "chime": [5, 10, 0, 3],
+     "root": 3
+    },
+    {
+     "center": "Cm7",
+     "bars": 1,
+     "strong": [0, 3, 7, 10],
+     "chime": [5, 10, 0, 3],
+     "root": 0
+    },
+    {
+     "center": "Ab",
+     "bars": 1,
+     "strong": [8, 0, 3],
+     "chime": [5, 8, 10, 0, 3],
+     "root": 8
+    },
+    {
+     "center": "Bbm",
+     "bars": 2,
+     "strong": [10, 1, 5],
+     "chime": [5, 8, 10, 3],
+     "root": 10
+    }
+   ],
+   "stems": {
+    "drums": "phase4/drums.m4a",
+    "bass": "phase4/bass.m4a",
+    "vocals": "phase4/vocals.m4a",
+    "other": "phase4/other.m4a"
+   }
+  }
+ ],
+ "identity": {
+  "acoustics": {
+   "rt60": 5.4,
+   "damping": 0.62,
+   "predelayMs": 48,
+   "revHP": 140,
+   "delayFeedback": 0.3,
+   "delayMultiplier": 1.333
+  },
+  "phrasing": "accent_sparse",
+  "zoneStyle": "blue_ice",
+  "defaultLook": "porcelain",
+  "void": 0.3,
+  "motion": "buoyant_boids",
+  "beat": "breath_swell",
+  "phaseTurn": "tide_rise",
+  "touch": "heart_pulse",
+  "surface": "bell_tide"
+ }
+}

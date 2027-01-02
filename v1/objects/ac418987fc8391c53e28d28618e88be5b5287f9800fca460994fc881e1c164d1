@@ -1,0 +1,415 @@
+{
+ "id": "tidal-bloom",
+ "title": "Tidal Bloom",
+ "order": 9,
+ "bpm": 93.0,
+ "key": "G minor",
+ "phraseBars": 4,
+ "gain": 1.0,
+ "leadFrames": 480,
+ "kit": "cathedral-strings",
+ "worldTitle": "Cathedral Strings",
+ "world": {
+  "name": "Illuminated stained-glass cathedral",
+  "floor": "shard",
+  "sky": "rays",
+  "walls": "cluster",
+  "pillarSides": 5,
+  "palettes": [
+   {
+    "a": [0.78, 0.12, 0.29],
+    "b": [0.18, 0.36, 0.88],
+    "base": [0.018, 0.01, 0.04]
+   },
+   {
+    "a": [0.16, 0.34, 0.95],
+    "b": [0.96, 0.77, 0.33],
+    "base": [0.01, 0.012, 0.056]
+   },
+   {
+    "a": [0.88, 0.14, 0.24],
+    "b": [1.0, 0.72, 0.42],
+    "base": [0.04, 0.008, 0.024]
+   },
+   {
+    "a": [0.96, 0.74, 0.3],
+    "b": [0.62, 0.5, 1.0],
+    "base": [0.04, 0.024, 0.04]
+   }
+  ],
+  "ground": "dark",
+  "accent": [0.965, 0.769, 0.325],
+  "shadow": [0.027, 0.016, 0.059],
+  "wall": {
+   "motif": "organ_pipe_prisms",
+   "stem": "other"
+  },
+  "wave": {
+   "motif": "rose_window_floor",
+   "stem": "drums",
+   "steps": [0, 4, 8, 12]
+  },
+  "boost": {
+   "motif": "sunbeam_halo",
+   "stem": "vocals"
+  },
+  "motes": {
+   "motif": "stained_glass_shards",
+   "stem": "bass"
+  }
+ },
+ "level": {
+  "crowd": 1,
+  "health": 0.9,
+  "speed": 1
+ },
+ "identity": {
+  "acoustics": {
+   "rt60": 4.8,
+   "damping": 0.22,
+   "predelayMs": 42,
+   "revHP": 150,
+   "delayFeedback": 0.5,
+   "delayMultiplier": 1.333
+  },
+  "phrasing": "choral_swell",
+  "zoneStyle": "golden_sanctum",
+  "defaultLook": "glass",
+  "void": 0.24,
+  "motion": "thermal_curl",
+  "beat": "breath_swell",
+  "phaseTurn": "eco_wake",
+  "touch": "drum_thud"
+ },
+ "phases": [
+  {
+   "id": "phase1",
+   "name": "Still Water",
+   "bars": 8,
+   "gain": 1,
+   "play": 0.42,
+   "chords": [
+    {
+     "center": "Gm7",
+     "bars": 1,
+     "strong": [7, 10, 2, 5],
+     "chime": [7, 10, 0, 2, 5],
+     "root": 7
+    },
+    {
+     "center": "F",
+     "bars": 1,
+     "strong": [5, 9, 0],
+     "chime": [7, 0, 2, 5],
+     "root": 5
+    },
+    {
+     "center": "Eb",
+     "bars": 1,
+     "strong": [3, 7, 10],
+     "chime": [7, 10, 0, 5],
+     "root": 3
+    },
+    {
+     "center": "Dm7",
+     "bars": 1,
+     "strong": [2, 5, 9, 0],
+     "chime": [7, 0, 2, 5],
+     "root": 2
+    },
+    {
+     "center": "Gm7",
+     "bars": 1,
+     "strong": [7, 10, 2, 5],
+     "chime": [7, 10, 0, 2, 5],
+     "root": 7
+    },
+    {
+     "center": "F",
+     "bars": 1,
+     "strong": [5, 9, 0],
+     "chime": [7, 0, 2, 5],
+     "root": 5
+    },
+    {
+     "center": "Eb",
+     "bars": 1,
+     "strong": [3, 7, 10],
+     "chime": [7, 10, 0, 5],
+     "root": 3
+    },
+    {
+     "center": "Dm7",
+     "bars": 1,
+     "strong": [2, 5, 9, 0],
+     "chime": [7, 0, 2, 5],
+     "root": 2
+    }
+   ],
+   "stems": {
+    "other": "phase1/other.m4a"
+   }
+  },
+  {
+   "id": "phase2",
+   "name": "Undertow",
+   "bars": 8,
+   "gain": 1.067,
+   "play": 0.513,
+   "chords": [
+    {
+     "center": "Gm7",
+     "bars": 1,
+     "strong": [7, 10, 2, 5],
+     "chime": [7, 10, 0, 2, 5],
+     "root": 7
+    },
+    {
+     "center": "F",
+     "bars": 1,
+     "strong": [5, 9, 0],
+     "chime": [7, 0, 2, 5],
+     "root": 5
+    },
+    {
+     "center": "Eb",
+     "bars": 1,
+     "strong": [3, 7, 10],
+     "chime": [7, 10, 0, 5],
+     "root": 3
+    },
+    {
+     "center": "Dm7",
+     "bars": 1,
+     "strong": [2, 5, 9, 0],
+     "chime": [7, 0, 2, 5],
+     "root": 2
+    },
+    {
+     "center": "Gm7",
+     "bars": 1,
+     "strong": [7, 10, 2, 5],
+     "chime": [7, 10, 0, 2, 5],
+     "root": 7
+    },
+    {
+     "center": "F",
+     "bars": 1,
+     "strong": [5, 9, 0],
+     "chime": [7, 0, 2, 5],
+     "root": 5
+    },
+    {
+     "center": "Eb",
+     "bars": 1,
+     "strong": [3, 7, 10],
+     "chime": [7, 10, 0, 5],
+     "root": 3
+    },
+    {
+     "center": "Dm7",
+     "bars": 1,
+     "strong": [2, 5, 9, 0],
+     "chime": [7, 0, 2, 5],
+     "root": 2
+    }
+   ],
+   "stems": {
+    "drums": "phase2/drums.m4a",
+    "bass": "phase2/bass.m4a",
+    "other": "phase2/other.m4a"
+   }
+  },
+  {
+   "id": "phase3",
+   "name": "Tidal Bloom",
+   "bars": 12,
+   "gain": 1.167,
+   "play": 0.623,
+   "chords": [
+    {
+     "center": "Eb",
+     "bars": 1,
+     "strong": [3, 7, 10],
+     "chime": [7, 10, 0, 5],
+     "root": 3
+    },
+    {
+     "center": "Bb",
+     "bars": 1,
+     "strong": [10, 2, 5],
+     "chime": [7, 10, 0, 2, 5],
+     "root": 10
+    },
+    {
+     "center": "F",
+     "bars": 1,
+     "strong": [5, 9, 0],
+     "chime": [7, 0, 2, 5],
+     "root": 5
+    },
+    {
+     "center": "Dm7",
+     "bars": 1,
+     "strong": [2, 5, 9, 0],
+     "chime": [7, 0, 2, 5],
+     "root": 2
+    },
+    {
+     "center": "Gm7",
+     "bars": 1,
+     "strong": [7, 10, 2, 5],
+     "chime": [7, 10, 0, 2, 5],
+     "root": 7
+    },
+    {
+     "center": "Bb",
+     "bars": 1,
+     "strong": [10, 2, 5],
+     "chime": [7, 10, 0, 2, 5],
+     "root": 10
+    },
+    {
+     "center": "F",
+     "bars": 1,
+     "strong": [5, 9, 0],
+     "chime": [7, 0, 2, 5],
+     "root": 5
+    },
+    {
+     "center": "Eb",
+     "bars": 1,
+     "strong": [3, 7, 10],
+     "chime": [7, 10, 0, 5],
+     "root": 3
+    },
+    {
+     "center": "Cm7",
+     "bars": 1,
+     "strong": [0, 3, 7, 10],
+     "chime": [7, 10, 0, 5],
+     "root": 0
+    },
+    {
+     "center": "F",
+     "bars": 1,
+     "strong": [5, 9, 0],
+     "chime": [7, 0, 2, 5],
+     "root": 5
+    },
+    {
+     "center": "Gm7",
+     "bars": 2,
+     "strong": [7, 10, 2, 5],
+     "chime": [7, 10, 0, 2, 5],
+     "root": 7
+    }
+   ],
+   "stems": {
+    "drums": "phase3/drums.m4a",
+    "bass": "phase3/bass.m4a",
+    "vocals": "phase3/vocals.m4a",
+    "other": "phase3/other.m4a"
+   }
+  },
+  {
+   "id": "phase4",
+   "name": "Cathedral Light",
+   "bars": 12,
+   "gain": 1.3,
+   "play": 0.75,
+   "chords": [
+    {
+     "center": "Eb",
+     "bars": 1,
+     "strong": [3, 7, 10],
+     "chime": [7, 10, 0, 5],
+     "root": 3
+    },
+    {
+     "center": "Bb",
+     "bars": 1,
+     "strong": [10, 2, 5],
+     "chime": [7, 10, 0, 2, 5],
+     "root": 10
+    },
+    {
+     "center": "F",
+     "bars": 1,
+     "strong": [5, 9, 0],
+     "chime": [7, 0, 2, 5],
+     "root": 5
+    },
+    {
+     "center": "Dm7",
+     "bars": 1,
+     "strong": [2, 5, 9, 0],
+     "chime": [7, 0, 2, 5],
+     "root": 2
+    },
+    {
+     "center": "Gm7",
+     "bars": 1,
+     "strong": [7, 10, 2, 5],
+     "chime": [7, 10, 0, 2, 5],
+     "root": 7
+    },
+    {
+     "center": "Bb",
+     "bars": 1,
+     "strong": [10, 2, 5],
+     "chime": [7, 10, 0, 2, 5],
+     "root": 10
+    },
+    {
+     "center": "F",
+     "bars": 1,
+     "strong": [5, 9, 0],
+     "chime": [7, 0, 2, 5],
+     "root": 5
+    },
+    {
+     "center": "Eb",
+     "bars": 1,
+     "strong": [3, 7, 10],
+     "chime": [7, 10, 0, 5],
+     "root": 3
+    },
+    {
+     "center": "Cm7",
+     "bars": 1,
+     "strong": [0, 3, 7, 10],
+     "chime": [7, 10, 0, 5],
+     "root": 0
+    },
+    {
+     "center": "F",
+     "bars": 1,
+     "strong": [5, 9, 0],
+     "chime": [7, 0, 2, 5],
+     "root": 5
+    },
+    {
+     "center": "Gm7",
+     "bars": 1,
+     "strong": [7, 10, 2, 5],
+     "chime": [7, 10, 0, 2, 5],
+     "root": 7
+    },
+    {
+     "center": "Eb",
+     "bars": 1,
+     "strong": [3, 7, 10],
+     "chime": [7, 10, 0, 5],
+     "root": 3
+    }
+   ],
+   "stems": {
+    "drums": "phase4/drums.m4a",
+    "bass": "phase4/bass.m4a",
+    "vocals": "phase4/vocals.m4a",
+    "other": "phase4/other.m4a"
+   }
+  }
+ ]
+}

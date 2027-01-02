@@ -1,0 +1,468 @@
+{
+ "id": "autobahn-halo",
+ "title": "Autobahn Halo",
+ "order": 18,
+ "bpm": 135.0,
+ "key": "A minor",
+ "phraseBars": 4,
+ "gain": 1.0,
+ "leadFrames": 480,
+ "kit": "overtone",
+ "worldTitle": "Neon Astral",
+ "world": {
+  "name": "Night autobahn into a star field",
+  "floor": "grid",
+  "sky": "rings",
+  "walls": "line",
+  "pillarSides": 6,
+  "palettes": [
+   {
+    "a": [0.22, 0.3, 0.85],
+    "b": [0.6, 0.7, 1.0],
+    "base": [0.008, 0.01, 0.042]
+   },
+   {
+    "a": [0.1, 0.6, 0.95],
+    "b": [1.0, 0.45, 0.85],
+    "base": [0.006, 0.018, 0.05]
+   },
+   {
+    "a": [0.55, 0.25, 1.0],
+    "b": [0.35, 0.95, 1.0],
+    "base": [0.024, 0.01, 0.056]
+   },
+   {
+    "a": [1.0, 0.3, 0.8],
+    "b": [0.7, 0.9, 1.0],
+    "base": [0.044, 0.01, 0.056]
+   }
+  ],
+  "ground": "dark",
+  "accent": [0.85, 0.9, 1.0],
+  "shadow": [0.014, 0.012, 0.045],
+  "wall": {
+   "motif": "marquee_streetlight_equalizer",
+   "stem": "other"
+  },
+  "wave": {
+   "motif": "plain",
+   "stem": "drums"
+  },
+  "boost": {
+   "motif": "sunbeam_halo",
+   "stem": "vocals"
+  },
+  "motes": {
+   "motif": "stardust_motes",
+   "stem": "other"
+  }
+ },
+ "level": {
+  "crowd": 1.05,
+  "health": 0.95,
+  "speed": 1.05
+ },
+ "phases": [
+  {
+   "id": "phase1",
+   "name": "Signal Drift",
+   "bars": 8,
+   "gain": 1,
+   "play": 0.42,
+   "wave": 1,
+   "chords": [
+    {
+     "center": "Em7",
+     "bars": 1,
+     "strong": [4, 7, 11, 2],
+     "chime": [9, 2, 4, 7],
+     "root": 4
+    },
+    {
+     "center": "Dm7",
+     "bars": 1,
+     "strong": [2, 5, 9, 0],
+     "chime": [9, 0, 2, 7],
+     "root": 2
+    },
+    {
+     "center": "Am7",
+     "bars": 2,
+     "strong": [9, 0, 4, 7],
+     "chime": [9, 0, 2, 4, 7],
+     "root": 9
+    },
+    {
+     "center": "Em7",
+     "bars": 1,
+     "strong": [4, 7, 11, 2],
+     "chime": [9, 2, 4, 7],
+     "root": 4
+    },
+    {
+     "center": "Dm7",
+     "bars": 1,
+     "strong": [2, 5, 9, 0],
+     "chime": [9, 0, 2, 7],
+     "root": 2
+    },
+    {
+     "center": "Am7",
+     "bars": 2,
+     "strong": [9, 0, 4, 7],
+     "chime": [9, 0, 2, 4, 7],
+     "root": 9
+    }
+   ],
+   "stems": {
+    "other": "phase1/other.m4a"
+   }
+  },
+  {
+   "id": "phase2",
+   "name": "Motorik",
+   "bars": 16,
+   "gain": 1.067,
+   "play": 0.513,
+   "wave": 3,
+   "chords": [
+    {
+     "center": "Em7",
+     "bars": 1,
+     "strong": [4, 7, 11, 2],
+     "chime": [9, 2, 4, 7],
+     "root": 4
+    },
+    {
+     "center": "Dm7",
+     "bars": 1,
+     "strong": [2, 5, 9, 0],
+     "chime": [9, 0, 2, 7],
+     "root": 2
+    },
+    {
+     "center": "Am7",
+     "bars": 2,
+     "strong": [9, 0, 4, 7],
+     "chime": [9, 0, 2, 4, 7],
+     "root": 9
+    },
+    {
+     "center": "Em7",
+     "bars": 1,
+     "strong": [4, 7, 11, 2],
+     "chime": [9, 2, 4, 7],
+     "root": 4
+    },
+    {
+     "center": "Dm7",
+     "bars": 1,
+     "strong": [2, 5, 9, 0],
+     "chime": [9, 0, 2, 7],
+     "root": 2
+    },
+    {
+     "center": "Am7",
+     "bars": 2,
+     "strong": [9, 0, 4, 7],
+     "chime": [9, 0, 2, 4, 7],
+     "root": 9
+    },
+    {
+     "center": "Em7",
+     "bars": 1,
+     "strong": [4, 7, 11, 2],
+     "chime": [9, 2, 4, 7],
+     "root": 4
+    },
+    {
+     "center": "Dm7",
+     "bars": 1,
+     "strong": [2, 5, 9, 0],
+     "chime": [9, 0, 2, 7],
+     "root": 2
+    },
+    {
+     "center": "Am7",
+     "bars": 2,
+     "strong": [9, 0, 4, 7],
+     "chime": [9, 0, 2, 4, 7],
+     "root": 9
+    },
+    {
+     "center": "Em7",
+     "bars": 1,
+     "strong": [4, 7, 11, 2],
+     "chime": [9, 2, 4, 7],
+     "root": 4
+    },
+    {
+     "center": "Dm7",
+     "bars": 1,
+     "strong": [2, 5, 9, 0],
+     "chime": [9, 0, 2, 7],
+     "root": 2
+    },
+    {
+     "center": "Am7",
+     "bars": 2,
+     "strong": [9, 0, 4, 7],
+     "chime": [9, 0, 2, 4, 7],
+     "root": 9
+    }
+   ],
+   "stems": {
+    "drums": "phase2/drums.m4a",
+    "bass": "phase2/bass.m4a",
+    "other": "phase2/other.m4a"
+   }
+  },
+  {
+   "id": "phase3",
+   "name": "Autobahn Halo",
+   "bars": 16,
+   "gain": 1.167,
+   "play": 0.623,
+   "wave": 5,
+   "chords": [
+    {
+     "center": "Em7",
+     "bars": 1,
+     "strong": [4, 7, 11, 2],
+     "chime": [9, 2, 4, 7],
+     "root": 4
+    },
+    {
+     "center": "F",
+     "bars": 1,
+     "strong": [5, 9, 0],
+     "chime": [9, 0, 2, 7],
+     "root": 5
+    },
+    {
+     "center": "G",
+     "bars": 1,
+     "strong": [7, 11, 2],
+     "chime": [9, 2, 4, 7],
+     "root": 7
+    },
+    {
+     "center": "C",
+     "bars": 1,
+     "strong": [0, 4, 7],
+     "chime": [9, 0, 2, 4, 7],
+     "root": 0
+    },
+    {
+     "center": "Em7",
+     "bars": 1,
+     "strong": [4, 7, 11, 2],
+     "chime": [9, 2, 4, 7],
+     "root": 4
+    },
+    {
+     "center": "Dm7",
+     "bars": 1,
+     "strong": [2, 5, 9, 0],
+     "chime": [9, 0, 2, 7],
+     "root": 2
+    },
+    {
+     "center": "Am7",
+     "bars": 2,
+     "strong": [9, 0, 4, 7],
+     "chime": [9, 0, 2, 4, 7],
+     "root": 9
+    },
+    {
+     "center": "Em7",
+     "bars": 1,
+     "strong": [4, 7, 11, 2],
+     "chime": [9, 2, 4, 7],
+     "root": 4
+    },
+    {
+     "center": "F",
+     "bars": 1,
+     "strong": [5, 9, 0],
+     "chime": [9, 0, 2, 7],
+     "root": 5
+    },
+    {
+     "center": "G",
+     "bars": 1,
+     "strong": [7, 11, 2],
+     "chime": [9, 2, 4, 7],
+     "root": 7
+    },
+    {
+     "center": "C",
+     "bars": 1,
+     "strong": [0, 4, 7],
+     "chime": [9, 0, 2, 4, 7],
+     "root": 0
+    },
+    {
+     "center": "Em7",
+     "bars": 1,
+     "strong": [4, 7, 11, 2],
+     "chime": [9, 2, 4, 7],
+     "root": 4
+    },
+    {
+     "center": "Dm7",
+     "bars": 1,
+     "strong": [2, 5, 9, 0],
+     "chime": [9, 0, 2, 7],
+     "root": 2
+    },
+    {
+     "center": "Am7",
+     "bars": 2,
+     "strong": [9, 0, 4, 7],
+     "chime": [9, 0, 2, 4, 7],
+     "root": 9
+    }
+   ],
+   "stems": {
+    "drums": "phase3/drums.m4a",
+    "bass": "phase3/bass.m4a",
+    "vocals": "phase3/vocals.m4a",
+    "other": "phase3/other.m4a"
+   }
+  },
+  {
+   "id": "phase4",
+   "name": "Event Horizon",
+   "bars": 16,
+   "gain": 1.3,
+   "play": 0.75,
+   "wave": 7,
+   "chords": [
+    {
+     "center": "Em7",
+     "bars": 1,
+     "strong": [4, 7, 11, 2],
+     "chime": [9, 2, 4, 7],
+     "root": 4
+    },
+    {
+     "center": "F",
+     "bars": 1,
+     "strong": [5, 9, 0],
+     "chime": [9, 0, 2, 7],
+     "root": 5
+    },
+    {
+     "center": "G",
+     "bars": 1,
+     "strong": [7, 11, 2],
+     "chime": [9, 2, 4, 7],
+     "root": 7
+    },
+    {
+     "center": "C",
+     "bars": 1,
+     "strong": [0, 4, 7],
+     "chime": [9, 0, 2, 4, 7],
+     "root": 0
+    },
+    {
+     "center": "Em7",
+     "bars": 1,
+     "strong": [4, 7, 11, 2],
+     "chime": [9, 2, 4, 7],
+     "root": 4
+    },
+    {
+     "center": "Dm7",
+     "bars": 1,
+     "strong": [2, 5, 9, 0],
+     "chime": [9, 0, 2, 7],
+     "root": 2
+    },
+    {
+     "center": "Am7",
+     "bars": 2,
+     "strong": [9, 0, 4, 7],
+     "chime": [9, 0, 2, 4, 7],
+     "root": 9
+    },
+    {
+     "center": "Em7",
+     "bars": 1,
+     "strong": [4, 7, 11, 2],
+     "chime": [9, 2, 4, 7],
+     "root": 4
+    },
+    {
+     "center": "F",
+     "bars": 1,
+     "strong": [5, 9, 0],
+     "chime": [9, 0, 2, 7],
+     "root": 5
+    },
+    {
+     "center": "G",
+     "bars": 1,
+     "strong": [7, 11, 2],
+     "chime": [9, 2, 4, 7],
+     "root": 7
+    },
+    {
+     "center": "C",
+     "bars": 1,
+     "strong": [0, 4, 7],
+     "chime": [9, 0, 2, 4, 7],
+     "root": 0
+    },
+    {
+     "center": "Em7",
+     "bars": 1,
+     "strong": [4, 7, 11, 2],
+     "chime": [9, 2, 4, 7],
+     "root": 4
+    },
+    {
+     "center": "Dm7",
+     "bars": 1,
+     "strong": [2, 5, 9, 0],
+     "chime": [9, 0, 2, 7],
+     "root": 2
+    },
+    {
+     "center": "Am7",
+     "bars": 2,
+     "strong": [9, 0, 4, 7],
+     "chime": [9, 0, 2, 4, 7],
+     "root": 9
+    }
+   ],
+   "stems": {
+    "drums": "phase4/drums.m4a",
+    "bass": "phase4/bass.m4a",
+    "vocals": "phase4/vocals.m4a",
+    "other": "phase4/other.m4a"
+   }
+  }
+ ],
+ "identity": {
+  "acoustics": {
+   "rt60": 3.85,
+   "damping": 0.18,
+   "predelayMs": 34,
+   "revHP": 300,
+   "delayFeedback": 0.48,
+   "delayMultiplier": 1.333
+  },
+  "phrasing": "choral_swell",
+  "zoneStyle": "molten_eclipse",
+  "defaultLook": "porcelain",
+  "void": 0.56,
+  "motion": "laminar_wave",
+  "beat": "exp_pump",
+  "phaseTurn": "eco_wake",
+  "touch": "sub_wave",
+  "surface": "star_road"
+ }
+}
